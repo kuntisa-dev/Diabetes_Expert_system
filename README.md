@@ -6,6 +6,8 @@ A professional, full-stack web application designed to leverage an expert system
 
 ---
 
+[Sao Kuntisa’s portfolio](https://www.saokuntisa.com/)
+
 ## 📸 Screenshots
 
 ### Sign in
